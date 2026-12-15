@@ -1,8 +1,8 @@
 {
-  "version": "0.2.26",
-  "file": "我的任务看板_安装包_0.2.26.exe",
-  "notes": "增量更新可用，升级后自动清理临时文件",
-  "asar": "app-0.2.26.asar",
-  "asarSize": 398156,
-  "asarSha256": "3a3a36c965be3ab6c79c3277afb8b6a2564e5c05048c2e19f80d468ba489e6b8"
+  "version": "0.2.27",
+  "file": "我的任务看板_安装包_0.2.27.exe",
+  "notes": "默认走 jsDelivr 增量更新，本机服务兜底",
+  "asar": "app-0.2.27.asar",
+  "asarSize": 398453,
+  "asarSha256": "f694e0d97ae774b68615398e72762176b734f291128d5363b20a98176ef27f9a"
 }
