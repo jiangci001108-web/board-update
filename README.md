@@ -37,8 +37,8 @@ node scripts/release.js --http --github "本次更新说明"
 ## 下载地址
 
 - 版本清单（jsDelivr CDN）：  
-  `https://cdn.jsdelivr.net/gh/jiangci001108-web/-@main/version.json`
+  `https://cdn.jsdelivr.net/gh/jiangci001108-web/board-update@main/version.json`
 - 版本清单（GitHub 直连）：  
-  `https://raw.githubusercontent.com/jiangci001108-web/-/main/version.json`
+  `https://raw.githubusercontent.com/jiangci001108-web/board-update/main/version.json`
 
 如果 CDN 短时间内仍显示旧版本，属于缓存延迟；客户端会同时查询 GitHub 接口并选择最高版本号。
