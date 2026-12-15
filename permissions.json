@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "hashAlg": "sha256-pepper-v1",
+  "superAdminHashes": [],
+  "viewerHashes": [],
+  "updatedAt": "2026-12-15T08:09:08.050Z",
+  "updatedByHash": "sha256:bc462423a7a4c1fa21d53353720591b7f448ae2e306eb6afdfe6108ffc908348"
+}
