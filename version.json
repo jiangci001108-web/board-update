@@ -1,8 +1,8 @@
 {
-  "version": "0.2.29",
-  "file": "我的任务看板_安装包_0.2.29.exe",
-  "notes": "更新检查多源取最高版本，CDN 缓存不再拖后腿",
-  "asar": "app-0.2.29.asar",
+  "version": "0.2.30",
+  "file": "我的任务看板_安装包_0.2.30.exe",
+  "notes": "增量通道实测版本",
+  "asar": "app-0.2.30.asar",
   "asarSize": 400096,
-  "asarSha256": "6eee2e36ba08e6e0de8bdbca4a5d6be175152fc5266191339596b17320dc999e"
+  "asarSha256": "7b77c7164b8f600820ef0d4bc9b446b46b542687ed707cd9a37acb4c9e5300d7"
 }
