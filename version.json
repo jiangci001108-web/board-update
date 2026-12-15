@@ -1,8 +1,8 @@
 {
-  "version": "0.2.32",
-  "file": "我的任务看板_安装包_0.2.32.exe",
-  "notes": "端到端增量实测",
-  "asar": "app-0.2.32.asar",
-  "asarSize": 400654,
-  "asarSha256": "49e8487888577300f9d47b88cdbe63bb55bb7a7611df73fdf032f1a928c38d12"
+  "version": "0.2.33",
+  "file": "我的任务看板_安装包_0.2.33.exe",
+  "notes": "更新源仓库改名为 board-update",
+  "asar": "app-0.2.33.asar",
+  "asarSize": 400665,
+  "asarSha256": "6245251f6670453d244f66d987f732dd593b5640b2a22fe9db19ebde5e9cbbe5"
 }
