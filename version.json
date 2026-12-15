@@ -1,8 +1,8 @@
 {
-  "version": "0.2.35",
-  "file": "我的任务看板_安装包_0.2.35.exe",
-  "notes": "排行榜权限改为哈希名单同步，修复权限配置更新",
-  "asar": "app-0.2.35.asar",
-  "asarSize": 440789,
-  "asarSha256": "0c3a19cf1b7aecf901046adc67370e0a84f9722b3246c77e3301e44b31e8e218"
+  "version": "0.2.36",
+  "file": "我的任务看板_安装包_0.2.36.exe",
+  "notes": "常规更新",
+  "asar": "app-0.2.36.asar",
+  "asarSize": 456655,
+  "asarSha256": "2aba66695b55b30280d8d0f91300e6710b060320eb57a754768215d5f9257ab8"
 }
