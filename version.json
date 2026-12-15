@@ -1,8 +1,8 @@
 {
-  "version": "0.2.27",
-  "file": "我的任务看板_安装包_0.2.27.exe",
-  "notes": "默认走 jsDelivr 增量更新，本机服务兜底",
-  "asar": "app-0.2.27.asar",
+  "version": "0.2.28",
+  "file": "我的任务看板_安装包_0.2.28.exe",
+  "notes": "验证 jsDelivr 增量更新通道",
+  "asar": "app-0.2.28.asar",
   "asarSize": 398453,
-  "asarSha256": "f694e0d97ae774b68615398e72762176b734f291128d5363b20a98176ef27f9a"
+  "asarSha256": "3ad7eb8bb81154126527d41a17b2bdc20532d325adefdaa5e90574f830101e17"
 }
