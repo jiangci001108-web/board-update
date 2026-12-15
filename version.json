@@ -1,8 +1,8 @@
 {
-  "version": "0.2.31",
-  "file": "我的任务看板_安装包_0.2.31.exe",
-  "notes": "更新检查带随机参数，发版即时可见",
-  "asar": "app-0.2.31.asar",
+  "version": "0.2.32",
+  "file": "我的任务看板_安装包_0.2.32.exe",
+  "notes": "端到端增量实测",
+  "asar": "app-0.2.32.asar",
   "asarSize": 400654,
-  "asarSha256": "909ad13feebcf1f4afffbd433017539782a454bd678841ea845c4865ca48636e"
+  "asarSha256": "49e8487888577300f9d47b88cdbe63bb55bb7a7611df73fdf032f1a928c38d12"
 }
