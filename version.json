@@ -1,8 +1,8 @@
 {
-  "version": "0.2.37",
-  "file": "我的任务看板_安装包_0.2.37.exe",
+  "version": "0.2.38",
+  "file": "我的任务看板_安装包_0.2.38.exe",
   "notes": "常规更新",
-  "asar": "app-0.2.37.asar",
-  "asarSize": 457247,
-  "asarSha256": "435558ff54f8f435cbf709f20f5cad11dcfb85d722219f5e7d92130939b1589b"
+  "asar": "app-0.2.38.asar",
+  "asarSize": 496300,
+  "asarSha256": "7699b63ae2ba250dcaeadee0a5e4920423a51c80a94d63ac0edf8fd05de1e4f1"
 }
