@@ -1,9 +1,9 @@
 {
-  "version": "0.3.1",
-  "file": "我的任务看板_安装包_0.3.1.exe",
-  "notes": "【0.3.1 更新说明】\n\n1. 任务详情页改为蓝白卡片风格，任务信息、进度时间、网盘地址和需求附件分区更清晰。\n2. 下单、开始制作、期待交付和完成时间改为竖向时间线，逾期、临近和已完成状态更直观。\n3. 底部任务状态按钮统一为蓝白选中样式；切换状态时按钮会显示“更新中…”并暂时禁用，避免重复点击。\n4. 完成信息弹窗同步改为蓝白分组卡片样式，提交时显示“回填中…”加载状态。\n5. 积分改为只读展示：已有积分直接回填，没有积分时提示“请查看派单说明”，交付提交不会改写积分。\n6. 更新链路增加 Ed25519 数字签名校验，后续安装包和增量包均可验证发布来源，降低被替换或传输损坏的风险。",
-  "asar": "app-0.3.1.asar",
-  "asarSize": 549361,
-  "asarSha256": "c4dd97056157cf7323ceef6821c016633f075a186054697d31b3cd8a046f61b7",
-  "asarSig": "hRTxllF5ToUfEif1w6Q7vYh2bVTqsf+xFe6EfWdRtNFm2u50QlAqleDzC8AB3SXGAz4QzKJS/U9ai1OhJM7RAQ=="
+  "version": "0.3.2",
+  "file": "我的任务看板_安装包_0.3.2.exe",
+  "notes": "【0.3.2 更新说明】\n\n1. 修复“连不上更新服务：getaddrinfo ENOTFOUND cdn.jsdelivr.net”导致无法更新的问题：下载时不再只认 jsDelivr，某个更新源连不上会自动切换到内网更新服务、GitHub 直连等其它可用源。\n2. 下载顺序调整为内网更新服务优先，其次 GitHub raw，最后 jsDelivr，避免 CDN 域名解析失败时更新中断。\n3. 补齐增量包下载的 Ed25519 签名校验参数，安装包和增量包都会验证发布来源后再安装。",
+  "asar": "app-0.3.2.asar",
+  "asarSize": 551318,
+  "asarSha256": "f9314766e3819fd5cdf1c4da3ec95551a8ccc3b243a59011c9ccb944a06c9c24",
+  "asarSig": "IVMDIJJfA0KWIFHwjk3X2920C9gHB4DUC3fE1MtFrR5KSX3TdPwUiTZlY6n1AlUAD5mFM0F9AQK3HH6V0xQqAA=="
 }
