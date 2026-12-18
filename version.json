@@ -1,9 +1,9 @@
 {
-  "version": "0.3.2",
-  "file": "我的任务看板_安装包_0.3.2.exe",
-  "notes": "【0.3.2 更新说明】\n\n1. 修复“连不上更新服务：getaddrinfo ENOTFOUND cdn.jsdelivr.net”导致无法更新的问题：下载时不再只认 jsDelivr，某个更新源连不上会自动切换到内网更新服务、GitHub 直连等其它可用源。\n2. 下载顺序调整为内网更新服务优先，其次 GitHub raw，最后 jsDelivr，避免 CDN 域名解析失败时更新中断。\n3. 补齐增量包下载的 Ed25519 签名校验参数，安装包和增量包都会验证发布来源后再安装。",
-  "asar": "app-0.3.2.asar",
-  "asarSize": 551318,
-  "asarSha256": "f9314766e3819fd5cdf1c4da3ec95551a8ccc3b243a59011c9ccb944a06c9c24",
-  "asarSig": "IVMDIJJfA0KWIFHwjk3X2920C9gHB4DUC3fE1MtFrR5KSX3TdPwUiTZlY6n1AlUAD5mFM0F9AQK3HH6V0xQqAA=="
+  "version": "0.3.3",
+  "file": "我的任务看板_安装包_0.3.3.exe",
+  "notes": "【0.3.3 更新说明】\n\n1. 首页任务清单、已交区和「我派出的单」卡片改为鼠标悬停时才显示蓝色描边，鼠标移开即消失；打开过详情的卡片不再保留常驻蓝色描边。\n2. 卡片上下间距调大：首页任务清单卡片间距由 5px 调整为 10px，「我派出的单」卡片间距由 8px 调整为 10px。\n3. 「我派出的单」卡片的悬停高亮统一为与首页一致的蓝色描边和柔和投影样式。\n4. 修复详情页 UI 冒烟测试写死日期、跨天后失败的问题，改为按当天日期动态生成测试数据。",
+  "asar": "app-0.3.3.asar",
+  "asarSize": 550651,
+  "asarSha256": "786e3aa8984e7d498c6391f52ddf5bb9eab042704f6686ee4a016b57c76f327e",
+  "asarSig": "ZyqT03dCm0601L5Hr7jEwcnmfMfWZeF/dioiztl1/yxCxeN5kWfr4vmbTkBKFjnnbjSXQVThhLQtzJPZrZgRAQ=="
 }
