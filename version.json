@@ -1,9 +1,9 @@
 {
-  "version": "0.3.4",
-  "file": "我的任务看板_安装包_0.3.4.exe",
-  "notes": "【0.3.4 更新说明】\n\n1. 修复首次登录选择「设计师 / 运营」身份或切换身份时弹出「保存身份失败」的问题：保存身份接口返回结果缺少成功标记，导致界面误判为保存失败；修复后选择身份会自动保存并正常进入对应工作台，选择失败时也会显示具体原因。\n\n（本版本是在 0.3.3 基础上只修复此问题的热修版，不包含其它新功能。）",
-  "asar": "app-0.3.4.asar",
-  "asarSize": 632678,
-  "asarSha256": "78027beebd246328f2bf3b07f0c266b8197b8b879304688e07d5eee39a8cf7ed",
-  "asarSig": "JC4p/t8/jxtnBqYkuHcPcmgj/CjcoUInfR0qbcxZlzVmal0a4YqcytMNRatJjcbId8CU5lM34yuy6hQEnAngDw=="
+  "version": "0.3.5",
+  "file": "我的任务看板_安装包_0.3.5.exe",
+  "notes": "【0.3.5 更新说明】\n\n1. 修复任务卡片只有标题区域能点开详情的问题：现在设计师首页的任务卡、已交区卡片、逾期/今日小卡片，点击卡片任意位置都能打开任务详情。\n2. 卡片内的「附件」「网盘」「截止时间」按钮仍保留原来的快捷功能，不会误跳详情；整张卡片悬停时显示手型光标，蓝色描边保持不变。\n3. 运营端任务卡片补齐整卡手型光标，「编辑」和「勾选催办」仍只响应各自按钮。\n\n（本版本是在 0.3.4 基础上只修复卡片点击问题的热修版，不包含多平台等其它新功能。）",
+  "asar": "app-0.3.5.asar",
+  "asarSize": 633164,
+  "asarSha256": "d6b63093bfde11bb50ba75aa31759d9a4f3d6d21a144a8c175b73901b983d049",
+  "asarSig": "8IPHmyRZiRXq7oh13M0kWOlsL6IdMlYNcDKlujH7C1ZghCJEiXdg9+m0DedD39cwirZdTgqBEF7QciD9wmaNAA=="
 }
