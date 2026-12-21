@@ -1,9 +1,9 @@
 {
-  "version": "0.3.7",
-  "file": "我的任务看板_安装包_0.3.7.exe",
-  "notes": "【0.3.7 更新说明】\n\n1. 修复钉钉表格读取过程中偶发报错 CURSOR_SNAPSHOT_CHANGED 的问题：翻页期间表格有人新增或修改记录时，自动丢弃已读到的旧结果，从第一页重新读取，最多自动重试 2 次。\n2. 重试后仍未读完时不再显示整段原始错误代码，改为提示「钉钉表格数据正在变化，读取没有完成，请点重试」，并保留「重试」按钮。\n\n（本版本是在 0.3.6 基础上只修复表格分页读取报错的热修版，不包含其它新功能。）",
-  "asar": "app-0.3.7.asar",
-  "asarSize": 636476,
-  "asarSha256": "078196fccbbfdbeca85744cf2aa6f69befa952366992dd2ce5acaa36dbfdd8fa",
-  "asarSig": "E+FrCZ+RjYDZ8YpC7eS0FU9odLtuVv381tSfICwr5m4ybVMCvV8EC8q6O/k/c+HKNqeUDZzygFeADj1Esk53DQ=="
+  "version": "0.3.8",
+  "file": "我的任务看板_安装包_0.3.8.exe",
+  "notes": "【0.3.8 更新说明】\n\n1. 修复全新安装后点「登录钉钉」提示「登录没完成（退出码 -2）」的问题：安装包现在完整包含随程序分发的 dws 运行环境（resources\\dws），不再只打包 app.asar。\n2. 新增发版校验：打包前自动补齐并检查 dws 运行环境，打包后和生成安装包后都会校验安装包内是否包含 resources\\dws\\dws.exe，缺少时直接中止发布，避免再次发出缺运行时的安装包。\n3. 优化缺少 dws 时的提示：首次配置页会明确提示「找不到 dws 运行环境，请用最新完整安装包重新安装」；启动登录失败时记录真实原因，不再只显示模糊的退出码。\n\n（本版本是在 0.3.7 基础上修复安装包缺少 dws 运行环境的热修版，不包含其它新功能。）",
+  "asar": "app-0.3.8.asar",
+  "asarSize": 637525,
+  "asarSha256": "b6203d8fba03b9c27f994ee87dea97e1df4a7c1380676178d198c001947a5569",
+  "asarSig": "i8bJGLe/OjmfgjxKFv83ck/92M0sLsyf7EhE4AsP0jAYx+5bN+EWJIqK0V3mWh8I/SDXYI9Ck2ofVfSH7TIcBQ=="
 }
