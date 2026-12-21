@@ -1,9 +1,9 @@
 {
-  "version": "0.3.8",
-  "file": "我的任务看板_安装包_0.3.8.exe",
-  "notes": "【0.3.8 更新说明】\n\n1. 修复全新安装后点「登录钉钉」提示「登录没完成（退出码 -2）」的问题：安装包现在完整包含随程序分发的 dws 运行环境（resources\\dws），不再只打包 app.asar。\n2. 新增发版校验：打包前自动补齐并检查 dws 运行环境，打包后和生成安装包后都会校验安装包内是否包含 resources\\dws\\dws.exe，缺少时直接中止发布，避免再次发出缺运行时的安装包。\n3. 优化缺少 dws 时的提示：首次配置页会明确提示「找不到 dws 运行环境，请用最新完整安装包重新安装」；启动登录失败时记录真实原因，不再只显示模糊的退出码。\n\n（本版本是在 0.3.7 基础上修复安装包缺少 dws 运行环境的热修版，不包含其它新功能。）",
-  "asar": "app-0.3.8.asar",
-  "asarSize": 637525,
-  "asarSha256": "b6203d8fba03b9c27f994ee87dea97e1df4a7c1380676178d198c001947a5569",
-  "asarSig": "i8bJGLe/OjmfgjxKFv83ck/92M0sLsyf7EhE4AsP0jAYx+5bN+EWJIqK0V3mWh8I/SDXYI9Ck2ofVfSH7TIcBQ=="
+  "version": "0.3.9",
+  "file": "我的任务看板_安装包_0.3.9.exe",
+  "notes": "【0.3.9 更新说明】\n\n1. 修复数据统计页偶发失败并显示一大段原始错误 JSON 的问题：钉钉表格查询服务返回 THREADPOOL_BUSY / FIELD_METADATA_UNAVAILABLE / TIMEOUT_ERROR 时，会自动等待后重试（最多 3 次，间隔逐步拉长），个人统计、团队统计及任务列表查询都生效。\n2. 自动重试仍未成功时，统计页不再显示原始报错代码，改为提示「钉钉表格查询服务暂时繁忙，请稍等片刻后点右上角刷新重试」。\n3. 其他统计失败信息也会压缩成简短文字，避免撑坏页面。\n\n（本版本是在 0.3.8 基础上修复钉钉查询服务繁忙导致统计失败的热修版，不包含其它新功能。）",
+  "asar": "app-0.3.9.asar",
+  "asarSize": 640409,
+  "asarSha256": "b016d3710a4ba94d8503154b2f95a31aaca39b534729cc07600a6a961550ec91",
+  "asarSig": "meXoEFGOBiwsN5lV36yIfMrrrx8OyAUAfTRVveBLzOY750OQUm8UwT1YvCkoY4BYNb+iXu4LbJQYVruPuPZxCA=="
 }
